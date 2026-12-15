@@ -1,0 +1,702 @@
+[
+  {
+    "skill_id": "SK-PROB",
+    "parent_skill_id": "",
+    "name": "概率与期望",
+    "role": "both",
+    "difficulty": "medium"
+  },
+  {
+    "skill_id": "SK-STOCH",
+    "parent_skill_id": "",
+    "name": "随机过程",
+    "role": "quant_research",
+    "difficulty": "hard"
+  },
+  {
+    "skill_id": "SK-STAT",
+    "parent_skill_id": "",
+    "name": "统计与推断",
+    "role": "both",
+    "difficulty": "medium"
+  },
+  {
+    "skill_id": "SK-LINALG",
+    "parent_skill_id": "",
+    "name": "线性代数",
+    "role": "both",
+    "difficulty": "medium"
+  },
+  {
+    "skill_id": "SK-CALC",
+    "parent_skill_id": "",
+    "name": "微积分",
+    "role": "both",
+    "difficulty": "medium"
+  },
+  {
+    "skill_id": "SK-OPT",
+    "parent_skill_id": "",
+    "name": "最优化",
+    "role": "quant_research",
+    "difficulty": "medium"
+  },
+  {
+    "skill_id": "SK-ML",
+    "parent_skill_id": "",
+    "name": "机器学习",
+    "role": "both",
+    "difficulty": "medium"
+  },
+  {
+    "skill_id": "SK-ALGO",
+    "parent_skill_id": "",
+    "name": "算法与数据结构",
+    "role": "quant_dev",
+    "difficulty": "medium"
+  },
+  {
+    "skill_id": "SK-MICRO",
+    "parent_skill_id": "",
+    "name": "市场微观结构",
+    "role": "quant_research",
+    "difficulty": "hard"
+  },
+  {
+    "skill_id": "SK-DERIV",
+    "parent_skill_id": "",
+    "name": "衍生品定价",
+    "role": "quant_research",
+    "difficulty": "hard"
+  },
+  {
+    "skill_id": "SK-FIN",
+    "parent_skill_id": "",
+    "name": "金融基础",
+    "role": "quant_research",
+    "difficulty": "medium"
+  },
+  {
+    "skill_id": "SK-BRAIN",
+    "parent_skill_id": "",
+    "name": "逻辑与脑筋急转弯",
+    "role": "both",
+    "difficulty": "medium"
+  },
+  {
+    "skill_id": "SK-CODE",
+    "parent_skill_id": "",
+    "name": "编程与数值实现",
+    "role": "quant_dev",
+    "difficulty": "medium"
+  },
+  {
+    "skill_id": "SK-PROB-01",
+    "parent_skill_id": "SK-PROB",
+    "name": "条件概率与贝叶斯",
+    "role": "both",
+    "difficulty": "medium"
+  },
+  {
+    "skill_id": "SK-PROB-02",
+    "parent_skill_id": "SK-PROB",
+    "name": "期望与线性期望",
+    "role": "both",
+    "difficulty": "medium"
+  },
+  {
+    "skill_id": "SK-PROB-03",
+    "parent_skill_id": "SK-PROB",
+    "name": "条件期望与全期望公式",
+    "role": "quant_research",
+    "difficulty": "hard"
+  },
+  {
+    "skill_id": "SK-PROB-04",
+    "parent_skill_id": "SK-PROB",
+    "name": "方差与协方差",
+    "role": "both",
+    "difficulty": "medium"
+  },
+  {
+    "skill_id": "SK-PROB-05",
+    "parent_skill_id": "SK-PROB",
+    "name": "常见分布",
+    "role": "both",
+    "difficulty": "medium"
+  },
+  {
+    "skill_id": "SK-PROB-06",
+    "parent_skill_id": "SK-PROB",
+    "name": "计数与组合概率",
+    "role": "both",
+    "difficulty": "medium"
+  },
+  {
+    "skill_id": "SK-PROB-07",
+    "parent_skill_id": "SK-PROB",
+    "name": "序统计量与极值",
+    "role": "quant_research",
+    "difficulty": "medium"
+  },
+  {
+    "skill_id": "SK-PROB-08",
+    "parent_skill_id": "SK-PROB",
+    "name": "几何概率",
+    "role": "both",
+    "difficulty": "medium"
+  },
+  {
+    "skill_id": "SK-PROB-09",
+    "parent_skill_id": "SK-PROB",
+    "name": "首步分析与递推",
+    "role": "quant_research",
+    "difficulty": "medium"
+  },
+  {
+    "skill_id": "SK-PROB-10",
+    "parent_skill_id": "SK-PROB",
+    "name": "停时与赌徒破产",
+    "role": "quant_research",
+    "difficulty": "medium"
+  },
+  {
+    "skill_id": "SK-PROB-11",
+    "parent_skill_id": "SK-PROB",
+    "name": "泊松过程与指数等待",
+    "role": "quant_research",
+    "difficulty": "medium"
+  },
+  {
+    "skill_id": "SK-PROB-12",
+    "parent_skill_id": "SK-PROB",
+    "name": "相关性与联合分布",
+    "role": "quant_research",
+    "difficulty": "medium"
+  },
+  {
+    "skill_id": "SK-PROB-13",
+    "parent_skill_id": "SK-PROB",
+    "name": "极限定理与概率不等式",
+    "role": "both",
+    "difficulty": "medium"
+  },
+  {
+    "skill_id": "SK-STOCH-01",
+    "parent_skill_id": "SK-STOCH",
+    "name": "随机游走与首达概率",
+    "role": "quant_research",
+    "difficulty": "medium"
+  },
+  {
+    "skill_id": "SK-STOCH-02",
+    "parent_skill_id": "SK-STOCH",
+    "name": "马尔可夫链",
+    "role": "quant_research",
+    "difficulty": "hard"
+  },
+  {
+    "skill_id": "SK-STOCH-03",
+    "parent_skill_id": "SK-STOCH",
+    "name": "布朗运动定义与性质",
+    "role": "quant_research",
+    "difficulty": "medium"
+  },
+  {
+    "skill_id": "SK-STOCH-04",
+    "parent_skill_id": "SK-STOCH",
+    "name": "鞅与可选停时",
+    "role": "quant_research",
+    "difficulty": "hard"
+  },
+  {
+    "skill_id": "SK-STOCH-05",
+    "parent_skill_id": "SK-STOCH",
+    "name": "布朗运动首达时间",
+    "role": "quant_research",
+    "difficulty": "hard"
+  },
+  {
+    "skill_id": "SK-STOCH-06",
+    "parent_skill_id": "SK-STOCH",
+    "name": "伊藤引理与随机微分方程",
+    "role": "quant_research",
+    "difficulty": "hard"
+  },
+  {
+    "skill_id": "SK-STOCH-07",
+    "parent_skill_id": "SK-STOCH",
+    "name": "最优停止",
+    "role": "quant_research",
+    "difficulty": "hard"
+  },
+  {
+    "skill_id": "SK-STAT-01",
+    "parent_skill_id": "SK-STAT",
+    "name": "估计量与无偏性",
+    "role": "quant_research",
+    "difficulty": "medium"
+  },
+  {
+    "skill_id": "SK-STAT-02",
+    "parent_skill_id": "SK-STAT",
+    "name": "极大似然估计",
+    "role": "both",
+    "difficulty": "medium"
+  },
+  {
+    "skill_id": "SK-STAT-03",
+    "parent_skill_id": "SK-STAT",
+    "name": "假设检验与p值",
+    "role": "quant_research",
+    "difficulty": "medium"
+  },
+  {
+    "skill_id": "SK-STAT-04",
+    "parent_skill_id": "SK-STAT",
+    "name": "置信区间与抽样分布",
+    "role": "quant_research",
+    "difficulty": "medium"
+  },
+  {
+    "skill_id": "SK-STAT-05",
+    "parent_skill_id": "SK-STAT",
+    "name": "线性回归推断与R²",
+    "role": "both",
+    "difficulty": "medium"
+  },
+  {
+    "skill_id": "SK-STAT-06",
+    "parent_skill_id": "SK-STAT",
+    "name": "过拟合与模型选择",
+    "role": "both",
+    "difficulty": "medium"
+  },
+  {
+    "skill_id": "SK-LINALG-01",
+    "parent_skill_id": "SK-LINALG",
+    "name": "向量空间与线性映射",
+    "role": "both",
+    "difficulty": "medium"
+  },
+  {
+    "skill_id": "SK-LINALG-02",
+    "parent_skill_id": "SK-LINALG",
+    "name": "矩阵运算与秩",
+    "role": "both",
+    "difficulty": "medium"
+  },
+  {
+    "skill_id": "SK-LINALG-03",
+    "parent_skill_id": "SK-LINALG",
+    "name": "特征值与对角化",
+    "role": "both",
+    "difficulty": "medium"
+  },
+  {
+    "skill_id": "SK-LINALG-04",
+    "parent_skill_id": "SK-LINALG",
+    "name": "正定与半正定矩阵",
+    "role": "quant_research",
+    "difficulty": "hard"
+  },
+  {
+    "skill_id": "SK-LINALG-05",
+    "parent_skill_id": "SK-LINALG",
+    "name": "最小二乘与投影",
+    "role": "both",
+    "difficulty": "medium"
+  },
+  {
+    "skill_id": "SK-LINALG-06",
+    "parent_skill_id": "SK-LINALG",
+    "name": "矩阵分解",
+    "role": "quant_research",
+    "difficulty": "medium"
+  },
+  {
+    "skill_id": "SK-LINALG-07",
+    "parent_skill_id": "SK-LINALG",
+    "name": "二次型与范数几何",
+    "role": "both",
+    "difficulty": "medium"
+  },
+  {
+    "skill_id": "SK-CALC-01",
+    "parent_skill_id": "SK-CALC",
+    "name": "极限与渐近",
+    "role": "both",
+    "difficulty": "easy"
+  },
+  {
+    "skill_id": "SK-CALC-02",
+    "parent_skill_id": "SK-CALC",
+    "name": "微分与泰勒展开",
+    "role": "both",
+    "difficulty": "easy"
+  },
+  {
+    "skill_id": "SK-CALC-03",
+    "parent_skill_id": "SK-CALC",
+    "name": "积分技巧",
+    "role": "both",
+    "difficulty": "medium"
+  },
+  {
+    "skill_id": "SK-CALC-04",
+    "parent_skill_id": "SK-CALC",
+    "name": "多元微积分",
+    "role": "quant_research",
+    "difficulty": "medium"
+  },
+  {
+    "skill_id": "SK-CALC-05",
+    "parent_skill_id": "SK-CALC",
+    "name": "常微分方程",
+    "role": "quant_research",
+    "difficulty": "medium"
+  },
+  {
+    "skill_id": "SK-CALC-06",
+    "parent_skill_id": "SK-CALC",
+    "name": "数值求根",
+    "role": "quant_dev",
+    "difficulty": "easy"
+  },
+  {
+    "skill_id": "SK-CALC-07",
+    "parent_skill_id": "SK-CALC",
+    "name": "数值积分与有限差分",
+    "role": "quant_dev",
+    "difficulty": "hard"
+  },
+  {
+    "skill_id": "SK-OPT-01",
+    "parent_skill_id": "SK-OPT",
+    "name": "无约束极值与梯度法",
+    "role": "both",
+    "difficulty": "medium"
+  },
+  {
+    "skill_id": "SK-OPT-02",
+    "parent_skill_id": "SK-OPT",
+    "name": "凸性与KKT条件",
+    "role": "quant_research",
+    "difficulty": "hard"
+  },
+  {
+    "skill_id": "SK-OPT-03",
+    "parent_skill_id": "SK-OPT",
+    "name": "拉格朗日乘子",
+    "role": "quant_research",
+    "difficulty": "medium"
+  },
+  {
+    "skill_id": "SK-OPT-04",
+    "parent_skill_id": "SK-OPT",
+    "name": "均值-方差组合优化",
+    "role": "quant_research",
+    "difficulty": "medium"
+  },
+  {
+    "skill_id": "SK-ML-01",
+    "parent_skill_id": "SK-ML",
+    "name": "监督学习与损失函数",
+    "role": "both",
+    "difficulty": "medium"
+  },
+  {
+    "skill_id": "SK-ML-02",
+    "parent_skill_id": "SK-ML",
+    "name": "偏差-方差与正则化",
+    "role": "both",
+    "difficulty": "medium"
+  },
+  {
+    "skill_id": "SK-ML-03",
+    "parent_skill_id": "SK-ML",
+    "name": "树模型与集成学习",
+    "role": "both",
+    "difficulty": "medium"
+  },
+  {
+    "skill_id": "SK-ML-04",
+    "parent_skill_id": "SK-ML",
+    "name": "神经网络与反向传播",
+    "role": "both",
+    "difficulty": "hard"
+  },
+  {
+    "skill_id": "SK-ML-05",
+    "parent_skill_id": "SK-ML",
+    "name": "时序特征与标签构造",
+    "role": "quant_research",
+    "difficulty": "hard"
+  },
+  {
+    "skill_id": "SK-ML-06",
+    "parent_skill_id": "SK-ML",
+    "name": "模型评估与数据泄漏",
+    "role": "both",
+    "difficulty": "medium"
+  },
+  {
+    "skill_id": "SK-ALGO-01",
+    "parent_skill_id": "SK-ALGO",
+    "name": "复杂度分析",
+    "role": "quant_dev",
+    "difficulty": "easy"
+  },
+  {
+    "skill_id": "SK-ALGO-02",
+    "parent_skill_id": "SK-ALGO",
+    "name": "数组与双指针",
+    "role": "quant_dev",
+    "difficulty": "easy"
+  },
+  {
+    "skill_id": "SK-ALGO-03",
+    "parent_skill_id": "SK-ALGO",
+    "name": "排序与选择",
+    "role": "quant_dev",
+    "difficulty": "medium"
+  },
+  {
+    "skill_id": "SK-ALGO-04",
+    "parent_skill_id": "SK-ALGO",
+    "name": "哈希与字符串",
+    "role": "quant_dev",
+    "difficulty": "medium"
+  },
+  {
+    "skill_id": "SK-ALGO-05",
+    "parent_skill_id": "SK-ALGO",
+    "name": "动态规划",
+    "role": "quant_dev",
+    "difficulty": "medium"
+  },
+  {
+    "skill_id": "SK-ALGO-06",
+    "parent_skill_id": "SK-ALGO",
+    "name": "二分与有序结构",
+    "role": "quant_dev",
+    "difficulty": "medium"
+  },
+  {
+    "skill_id": "SK-ALGO-07",
+    "parent_skill_id": "SK-ALGO",
+    "name": "栈队列与堆",
+    "role": "quant_dev",
+    "difficulty": "medium"
+  },
+  {
+    "skill_id": "SK-ALGO-08",
+    "parent_skill_id": "SK-ALGO",
+    "name": "图与树",
+    "role": "quant_dev",
+    "difficulty": "medium"
+  },
+  {
+    "skill_id": "SK-ALGO-09",
+    "parent_skill_id": "SK-ALGO",
+    "name": "随机化算法与采样",
+    "role": "quant_dev",
+    "difficulty": "medium"
+  },
+  {
+    "skill_id": "SK-ALGO-10",
+    "parent_skill_id": "SK-ALGO",
+    "name": "位运算与数论",
+    "role": "quant_dev",
+    "difficulty": "easy"
+  },
+  {
+    "skill_id": "SK-MICRO-01",
+    "parent_skill_id": "SK-MICRO",
+    "name": "订单簿与买卖价差",
+    "role": "quant_research",
+    "difficulty": "medium"
+  },
+  {
+    "skill_id": "SK-MICRO-02",
+    "parent_skill_id": "SK-MICRO",
+    "name": "做市与库存风险",
+    "role": "quant_research",
+    "difficulty": "hard"
+  },
+  {
+    "skill_id": "SK-MICRO-03",
+    "parent_skill_id": "SK-MICRO",
+    "name": "市场冲击与交易成本",
+    "role": "quant_research",
+    "difficulty": "medium"
+  },
+  {
+    "skill_id": "SK-MICRO-04",
+    "parent_skill_id": "SK-MICRO",
+    "name": "高频交易与延迟",
+    "role": "quant_dev",
+    "difficulty": "hard"
+  },
+  {
+    "skill_id": "SK-MICRO-05",
+    "parent_skill_id": "SK-MICRO",
+    "name": "流动性度量与滑点",
+    "role": "quant_research",
+    "difficulty": "medium"
+  },
+  {
+    "skill_id": "SK-DERIV-01",
+    "parent_skill_id": "SK-DERIV",
+    "name": "远期与期货定价",
+    "role": "quant_research",
+    "difficulty": "medium"
+  },
+  {
+    "skill_id": "SK-DERIV-02",
+    "parent_skill_id": "SK-DERIV",
+    "name": "期权平价与无套利边界",
+    "role": "quant_research",
+    "difficulty": "medium"
+  },
+  {
+    "skill_id": "SK-DERIV-03",
+    "parent_skill_id": "SK-DERIV",
+    "name": "Black-Scholes-Merton",
+    "role": "quant_research",
+    "difficulty": "hard"
+  },
+  {
+    "skill_id": "SK-DERIV-04",
+    "parent_skill_id": "SK-DERIV",
+    "name": "希腊字母与动态对冲",
+    "role": "quant_research",
+    "difficulty": "hard"
+  },
+  {
+    "skill_id": "SK-DERIV-05",
+    "parent_skill_id": "SK-DERIV",
+    "name": "隐含波动率与微笑",
+    "role": "quant_research",
+    "difficulty": "hard"
+  },
+  {
+    "skill_id": "SK-DERIV-06",
+    "parent_skill_id": "SK-DERIV",
+    "name": "奇异期权与结构化产品",
+    "role": "quant_research",
+    "difficulty": "hard"
+  },
+  {
+    "skill_id": "SK-DERIV-07",
+    "parent_skill_id": "SK-DERIV",
+    "name": "利率与固收衍生品",
+    "role": "quant_research",
+    "difficulty": "hard"
+  },
+  {
+    "skill_id": "SK-FIN-01",
+    "parent_skill_id": "SK-FIN",
+    "name": "货币时间价值与债券",
+    "role": "quant_research",
+    "difficulty": "easy"
+  },
+  {
+    "skill_id": "SK-FIN-02",
+    "parent_skill_id": "SK-FIN",
+    "name": "收益率曲线与久期",
+    "role": "quant_research",
+    "difficulty": "medium"
+  },
+  {
+    "skill_id": "SK-FIN-03",
+    "parent_skill_id": "SK-FIN",
+    "name": "风险度量 VaR/ES",
+    "role": "quant_research",
+    "difficulty": "medium"
+  },
+  {
+    "skill_id": "SK-FIN-04",
+    "parent_skill_id": "SK-FIN",
+    "name": "组合理论与 CAPM",
+    "role": "quant_research",
+    "difficulty": "medium"
+  },
+  {
+    "skill_id": "SK-FIN-05",
+    "parent_skill_id": "SK-FIN",
+    "name": "因子模型与 Alpha",
+    "role": "quant_research",
+    "difficulty": "hard"
+  },
+  {
+    "skill_id": "SK-BRAIN-01",
+    "parent_skill_id": "SK-BRAIN",
+    "name": "逻辑推理与博弈",
+    "role": "both",
+    "difficulty": "medium"
+  },
+  {
+    "skill_id": "SK-BRAIN-02",
+    "parent_skill_id": "SK-BRAIN",
+    "name": "称重与信息编码",
+    "role": "both",
+    "difficulty": "hard"
+  },
+  {
+    "skill_id": "SK-BRAIN-03",
+    "parent_skill_id": "SK-BRAIN",
+    "name": "不变量与归纳",
+    "role": "both",
+    "difficulty": "medium"
+  },
+  {
+    "skill_id": "SK-BRAIN-04",
+    "parent_skill_id": "SK-BRAIN",
+    "name": "帽子与囚犯策略",
+    "role": "both",
+    "difficulty": "hard"
+  },
+  {
+    "skill_id": "SK-BRAIN-05",
+    "parent_skill_id": "SK-BRAIN",
+    "name": "概率直觉与决策",
+    "role": "both",
+    "difficulty": "medium"
+  },
+  {
+    "skill_id": "SK-CODE-01",
+    "parent_skill_id": "SK-CODE",
+    "name": "浮点与数值稳定性",
+    "role": "quant_dev",
+    "difficulty": "medium"
+  },
+  {
+    "skill_id": "SK-CODE-02",
+    "parent_skill_id": "SK-CODE",
+    "name": "蒙特卡洛模拟",
+    "role": "quant_dev",
+    "difficulty": "medium"
+  },
+  {
+    "skill_id": "SK-CODE-03",
+    "parent_skill_id": "SK-CODE",
+    "name": "随机数生成与采样",
+    "role": "quant_dev",
+    "difficulty": "medium"
+  },
+  {
+    "skill_id": "SK-CODE-04",
+    "parent_skill_id": "SK-CODE",
+    "name": "向量化与性能工程",
+    "role": "quant_dev",
+    "difficulty": "medium"
+  },
+  {
+    "skill_id": "SK-CODE-05",
+    "parent_skill_id": "SK-CODE",
+    "name": "可复现性与测试",
+    "role": "quant_dev",
+    "difficulty": "easy"
+  }
+]
