@@ -1,0 +1,13 @@
+# Only publish reviewed source and explicitly selected data.
+*
+!/.gitignore
+!/README.md
+!/quantpath.py
+!/tools/
+!/tools/gen_original.py
+!/tools/fix_original.py
+!/tools/round3_original.py
+!/data/
+!/data/skills.json
+!/data/job_references.json
+!/test_quantpath.py
