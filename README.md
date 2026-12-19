@@ -3,7 +3,7 @@
   <h1>QuantPath · 智径</h1>
   <p><strong>知人明己，择径而行。</strong></p>
   <p>面向国内私募量化研究（QR）与量化开发（QD）实习申请者的笔试与面试训练平台</p>
-  <p><a href="https://quantpath.site/"><strong>在线体验</strong></a>　·　<a href="./QuantPath-Memo-R18-Final.pdf">产品 Memo（两页 PDF）</a>　·　<a href="./PROGRESS.md">迭代与内测进度</a>　·　<a href="./QuantPath-R18.zip">R18 源码包</a></p>
+  <p><a href="https://quantpath.site/"><strong>在线体验</strong></a>　·　<a href="./QuantPath-Memo-R18-Final.pdf">产品 Memo（两页 PDF）</a>　·　<a href="./PROGRESS.md">迭代与内测进度</a>　·　<a href="./QuantPath-R19.zip">R19 源码包</a></p>
 </div>
 
 > **候选人**　我拿过去五年的数据测了一下，这个策略每年都赚钱。
@@ -31,9 +31,15 @@
 
 通用聊天工具可以自由追问。智径预先整理了国内私募岗位、题源和复盘要点，方便在同一标准下反复练习。公开面经无法覆盖全部申请者，所以不据此预测录取概率。
 
-- **能力边界**　公开版按本地规则选择追问，不调用在线大模型。要点覆盖仅说明识别到相关表述，不能证明推理正确。详见[一次三轮自测](./PROGRESS.md#replay)。
+- **能力边界**　默认按本地规则练习，R19 支持主动开启 DeepSeek 辅助追问和复盘。要点覆盖仅说明识别到相关表述，不能证明推理正确。详见[一次三轮自测](./PROGRESS.md#replay)。
 - **数据时效**　岗位是 2026 年 12 月 15 日的快照，投递前请核实公司最新招聘公告。
 - **隐私与存储**　简历、训练记录和新增帖子、回复保存在当前浏览器。论坛尚不支持多人实时交流。建议使用脱敏材料，清理浏览器数据前先备份。语音输入能力取决于浏览器。
+
+## 当前版本 R19
+
+[完整源码](./QuantPath-R19.zip) · [AI 服务配置、数据范围与测试方法](./R19.md)
+
+两页 Memo 记录 R18 的产品设计与迭代。R19 保留本地训练流程，增加可选的简历诊断、岗位推荐、面试追问、逐轮复盘和笔试讲解。静态页面可以独立练习，在线模型功能需要 Python 服务和服务端密钥。体验时请使用示例或脱敏资料。
 
 ## 本地运行
 
@@ -50,14 +56,14 @@ python3 -m http.server 8080 --bind 127.0.0.1
 使用 Python 3.11+ 和 Node.js 22+。以下命令从仓库根目录运行，解压到单独的目录，保留仓库中的发布版。
 
 ```bash
-python3 -m zipfile -e QuantPath-R18.zip build-r18
-cd build-r18/web
+python3 -m zipfile -e QuantPath-R19.zip build-r19
+cd build-r19/web
 python3 build.py
 node test_release.cjs
 node test_r17.cjs
 ```
 
-构建产物为 `build-r18/web/dist/index.html`。两组测试分别覆盖论坛筛选与三轮追问，以及组卷、题号稳定性、备份还原和岗位方向隔离。测试范围及结果见[进度记录](./PROGRESS.md)。
+构建产物为 `build-r19/web/dist/index.html`。两组测试分别覆盖论坛筛选与三轮追问，以及组卷、题号稳定性、备份还原和岗位方向隔离。测试范围及结果见[进度记录](./PROGRESS.md)。
 
 原有 Python 命令行工具使用独立数据。在仓库根目录运行 `python3 quantpath.py --jobs --role QD` 查看开发岗位，运行 `python3 -m unittest -v` 执行测试。
 
